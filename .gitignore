@@ -1,0 +1,4 @@
+models/content_sim_df.pkl
+__pycache__/
+*.pyc
+.env

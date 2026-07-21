@@ -1,0 +1,296 @@
+
+
+==================================================
+Update Time: 2026-07-13 18:03:32.361702
+Daily Update Started
+
+
+----- update_movies_master.py -----
+Fetching TMDB Movies...
+Fetching now_playing...
+Status Code: 200
+Fetching popular...
+Status Code: 200
+Fetching top_rated...
+Status Code: 200
+Fetching upcoming...
+Status Code: 200
+Fetched 80 movies
+Added 0 new movies
+Total movies: 9792
+
+----- build_metadata.py -----
+Metadata built for 9792 movies
+
+----- train_content_model.py -----
+Building TF-IDF Matrix...
+Calculating Similarity Matrix...
+
+ERROR:
+Traceback (most recent call last):
+  File "C:\Users\BS01057\Desktop\RealTimeMovieRecommendationSystem\scripts\train_content_model.py", line 87, in <module>
+    print("\u2705 Content Model Saved")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+
+----- train_svd_model.py -----
+Training SVD Model...
+
+ERROR:
+Traceback (most recent call last):
+  File "C:\Users\BS01057\Desktop\RealTimeMovieRecommendationSystem\scripts\train_svd_model.py", line 83, in <module>
+    print(
+    ~~~~~^
+        "\u2705 SVD Model Saved"
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Program Files\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+
+----- build_popular_movies.py -----
+Loading datasets...
+Building popularity model...
+
+ERROR:
+Traceback (most recent call last):
+  File "C:\Users\BS01057\Desktop\RealTimeMovieRecommendationSystem\scripts\build_popular_movies.py", line 113, in <module>
+    print(
+    ~~~~~^
+        f"\u2705 Popular Movies Model Saved"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Program Files\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+
+Daily Update Complete
+
+
+==================================================
+Update Time: 2026-07-13 18:06:23.795721
+Daily Update Started
+
+
+----- update_movies_master.py -----
+Fetching TMDB Movies...
+Fetching now_playing...
+Status Code: 200
+Fetching popular...
+Status Code: 200
+Fetching top_rated...
+Status Code: 200
+Fetching upcoming...
+Status Code: 200
+Fetched 80 movies
+Added 0 new movies
+Total movies: 9792
+
+----- build_metadata.py -----
+Metadata built for 9792 movies
+
+----- train_content_model.py -----
+Building TF-IDF Matrix...
+Calculating Similarity Matrix...
+
+ERROR:
+Traceback (most recent call last):
+  File "C:\Users\BS01057\Desktop\RealTimeMovieRecommendationSystem\scripts\train_content_model.py", line 87, in <module>
+    print("\u2705 Content Model Saved")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+
+----- train_svd_model.py -----
+Training SVD Model...
+
+ERROR:
+Traceback (most recent call last):
+  File "C:\Users\BS01057\Desktop\RealTimeMovieRecommendationSystem\scripts\train_svd_model.py", line 83, in <module>
+    print(
+    ~~~~~^
+        "\u2705 SVD Model Saved"
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Program Files\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+
+----- build_popular_movies.py -----
+Loading datasets...
+Building popularity model...
+
+ERROR:
+Traceback (most recent call last):
+  File "C:\Users\BS01057\Desktop\RealTimeMovieRecommendationSystem\scripts\build_popular_movies.py", line 113, in <module>
+    print(
+    ~~~~~^
+        f"\u2705 Popular Movies Model Saved"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Program Files\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+
+Daily Update Complete
+
+
+==================================================
+Update Time: 2026-07-14 11:47:26.691019
+Daily Update Started
+
+
+----- update_movies_master.py -----
+Fetching TMDB Movies...
+Fetching now_playing...
+Status Code: 200
+Fetching popular...
+Status Code: 200
+Fetching top_rated...
+Status Code: 200
+Fetching upcoming...
+Status Code: 200
+Fetched 80 movies
+Added 4 new movies
+Total movies: 9876
+
+----- build_metadata.py -----
+Metadata built for 9876 movies
+
+----- train_content_model.py -----
+Building TF-IDF Matrix...
+Calculating Similarity Matrix...
+
+ERROR:
+Traceback (most recent call last):
+  File "C:\Users\BS01057\Desktop\RealTimeMovieRecommendationSystem\scripts\train_content_model.py", line 87, in <module>
+    print("\u2705 Content Model Saved")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+
+----- train_svd_model.py -----
+Training SVD Model...
+
+ERROR:
+Traceback (most recent call last):
+  File "C:\Users\BS01057\Desktop\RealTimeMovieRecommendationSystem\scripts\train_svd_model.py", line 83, in <module>
+    print(
+    ~~~~~^
+        "\u2705 SVD Model Saved"
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Program Files\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+
+----- build_popular_movies.py -----
+Loading datasets...
+Building popularity model...
+
+ERROR:
+Traceback (most recent call last):
+  File "C:\Users\BS01057\Desktop\RealTimeMovieRecommendationSystem\scripts\build_popular_movies.py", line 113, in <module>
+    print(
+    ~~~~~^
+        f"\u2705 Popular Movies Model Saved"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Program Files\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+
+Daily Update Complete
+
+
+==================================================
+Update Time: 2026-07-21 15:20:23.291588
+Daily Update Started
+
+
+----- update_movies_master.py -----
+Fetching TMDB Movies...
+Fetching now_playing...
+Status Code: 200
+Fetching popular...
+Status Code: 200
+Fetching top_rated...
+Status Code: 200
+Fetching upcoming...
+Status Code: 200
+Fetched 80 movies
+Added 12 new movies
+Total movies: 9888
+
+----- build_metadata.py -----
+Metadata built for 9888 movies
+
+----- train_content_model.py -----
+Building TF-IDF Matrix...
+Calculating Similarity Matrix...
+
+ERROR:
+Traceback (most recent call last):
+  File "C:\Users\BS01057\Desktop\RealTimeMovieRecommendationSystem\scripts\train_content_model.py", line 87, in <module>
+    print("\u2705 Content Model Saved")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+
+----- train_svd_model.py -----
+Training SVD Model...
+
+ERROR:
+Traceback (most recent call last):
+  File "C:\Users\BS01057\Desktop\RealTimeMovieRecommendationSystem\scripts\train_svd_model.py", line 83, in <module>
+    print(
+    ~~~~~^
+        "\u2705 SVD Model Saved"
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Program Files\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+
+----- build_popular_movies.py -----
+Loading datasets...
+Building popularity model...
+
+ERROR:
+Traceback (most recent call last):
+  File "C:\Users\BS01057\Desktop\RealTimeMovieRecommendationSystem\scripts\build_popular_movies.py", line 113, in <module>
+    print(
+    ~~~~~^
+        f"\u2705 Popular Movies Model Saved"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Program Files\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+
+Daily Update Complete

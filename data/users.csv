@@ -1,0 +1,6 @@
+user_id,name,email,password,role
+1,Admin,admin@gmail.com,admin112233,admin
+3,abc,aa12@gmail.com,123,user
+3,hasan,hasan12@gmail.com,hasan12,user
+4,karim,karim@gmail.com,123,user
+5,abc,abc.com,123,user
